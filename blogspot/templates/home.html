@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block title %}BlogSpot Home{% endblock %}
+{% block content %}
+<div class="hero text-center">
+  <h1 class="display-5 fw-bold">Welcome to BlogSpot</h1>
+  <p class="lead text-muted">Create, manage, and share your stories in a polished blogging experience.</p>
+  <div class="mt-4">
+    <a class="btn btn-primary btn-lg me-2" href="{% url 'blog_list' %}">Browse Blogs</a>
+    <a class="btn btn-outline-light btn-lg" href="{% url 'register' %}">Register</a>
+  </div>
+</div>
+{% endblock %}

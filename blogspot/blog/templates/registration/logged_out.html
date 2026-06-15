@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+{% block title %}Logged Out{% endblock %}
+{% block content %}
+<div class="content-card mx-auto text-center" style="max-width: 560px;">
+  <h2 class="mb-3">You are logged out</h2>
+  <p class="text-muted mb-4">You have successfully logged out of BlogSpot.</p>
+  <a href="{% url 'login' %}" class="btn btn-primary me-2">Login Again</a>
+  <a href="{% url 'homemain' %}" class="btn btn-outline-light">Return Home</a>
+</div>
+{% endblock %}

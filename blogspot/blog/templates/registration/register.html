@@ -1,0 +1,12 @@
+{% extends "layout.html" %}
+{% block title %}Register{% endblock %}
+{% block content %}
+<div class="content-card mx-auto" style="max-width: 520px;">
+  <h2 class="mb-4">Create an Account</h2>
+  <form action="" method="post">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button class="btn btn-primary w-100">Register</button>
+  </form>
+</div>
+{% endblock %}
